@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Notificación Retro AOL</title>
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; margin-top: 50px; }
+        .btn-mail { padding: 10px 20px; font-size: 16px; cursor: pointer; }
+    </style>
+</head>
+<body>
+
+    <h2>Simulador de Correo Retro</h2>
+    <button class="btn-mail" onclick="recibirEmail()">Simular Llegada de Correo</button>
+
+    <audio id="aolSound" src="./Audio/you-got-mail.mp3"></audio>
+
+    <script>
+        function recibirEmail() {
+            // 1. Reproducir el mítico sonido
+            const audio = document.getElementById('aolSound');
+            audio.play().catch(error => {
+                console.log("El navegador bloqueó el audio automático hasta que interactúes:", error);
+            });
+
+            // 2. Aquí puedes disparar la caja de aviso
+            mostrarNotificacion();
+        }
+
+        function mostrarNotificacion() {
+            // Lógica para mostrar la caja de aviso (ver siguiente sección)
+            alert("You have mail!"); 
+        }
+    </script>
+
+</body>
+</html>

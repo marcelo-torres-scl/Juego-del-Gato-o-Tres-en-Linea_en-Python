@@ -1,0 +1,32 @@
+/* Estilos para evocar la estética de los 90 */
+
+.retro-window {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 320px;
+    z-index: 1050;
+    display: none; /* jQuery se encargará de mostrarlo */
+    border: 3px outset #eee !important; /* Efecto biselado clásico */
+    background-color: #cbcbcb !important;
+}
+
+.retro-header {
+    background-color: #000080; /* Azul marino clásico de Windows/AOL */
+    font-weight: bold;
+}
+
+/* Animación simple para el icono del buzón */
+.mailbox-icon {
+    font-size: 3rem;
+    transition: transform 0.3s ease;
+}
+
+.mailbox-icon.open {
+    animation: bounce 0.5s infinite alternate;
+}
+
+@keyframes bounce {
+    from { transform: translateY(0); }
+    to { transform: translateY(-5px); }
+}
